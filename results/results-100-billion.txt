@@ -1,0 +1,29 @@
+# Benchmark: 100 Billion Characters
+
+Rayon thread count: 8
+Number of chunks: 10,000
+Generated characters: 100,000,000,000
+
+Total number of words: 3,566,488,428
+Hamlet dictionary size: 4,606
+Unique matched words: 2,010
+Total matches (including repetitions): 19,322,322
+
+Matches by word length:
+1 letter: 2 unique words, 10,164,604 total matches
+2 letters: 40 unique words, 7,526,585 total matches
+3 letters: 209 unique words, 1,455,268 total matches
+4 letters: 650 unique words, 167,592 total matches
+5 letters: 843 unique words, 7,959 total matches
+6 letters: 255 unique words, 303 total matches
+7 letters: 11 unique words, 11 total matches
+
+Runs:
+2-word runs: 103,822
+3-word runs: 515
+4-word runs: 3
+
+Longest run: 4 words
+Example: an a en up
+
+Elapsed time: 52.463 seconds

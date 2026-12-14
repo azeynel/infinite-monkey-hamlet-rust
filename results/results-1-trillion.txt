@@ -1,0 +1,40 @@
+# Benchmark: 1 Trillion Characters
+
+Rayon thread count: 8
+Number of chunks: 100,000
+Generated characters: 1,000,000,000,000
+
+Total number of words: 35,665,232,917
+Hamlet dictionary size: 4,606
+Unique matched words: 2,664
+Total matches (including repetitions): 193,195,951
+
+Matches by word length:
+1 letter: 2 unique words, 101,611,728 total matches
+2 letters: 40 unique words, 75,249,584 total matches
+3 letters: 209 unique words, 14,572,519 total matches
+4 letters: 650 unique words, 1,678,505 total matches
+5 letters: 843 unique words, 80,500 total matches
+6 letters: 823 unique words, 3,009 total matches
+7 letters: 96 unique words, 105 total matches
+8 letters: 1 unique word, 1 total match
+
+Runs:
+2-word runs: 1,033,971
+3-word runs: 5,626
+4-word runs: 27
+
+Total runs of four or more words: 27
+Longest run: 4 words
+Example: a i do i
+
+Elapsed time: 527.265 seconds
+
+System resource usage:
+Real time: 527.72 seconds
+User time: 4,101.93 seconds
+System time: 6.93 seconds
+Maximum resident set size: 1,413,709,824 bytes
+Peak memory footprint: 1,404,710,640 bytes
+Swap usage: 0
+Page faults: 0

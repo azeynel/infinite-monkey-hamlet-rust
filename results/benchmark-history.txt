@@ -1,0 +1,254 @@
+   Compiling hamlet-rust v0.1.0 (/Users/a/hamlet-rust)
+    Finished `release` profile [optimized] target(s) in 0.97s
+     Running `target/release/parallel`
+Rayon thread count: 2
+Number of chunks: 1000
+
+Generated characters (k): 100_000_000_00
+Total number of words: 356660965
+Hamlet dictionary size: 4606
+Unique matched words: 1483
+Total matches (including repetitions): 1932372
+
+Matches by word length:
+1 letters: 2 unique words, 1016411 total matches
+2 letters: 40 unique words, 753028 total matches
+3 letters: 209 unique words, 145575 total matches
+4 letters: 650 unique words, 16473 total matches
+5 letters: 546 unique words, 848 total matches
+6 letters: 35 unique words, 36 total matches
+7 letters: 1 unique words, 1 total matches
+
+Run counts by length:
+2-word runs: 10311
+3-word runs: 63
+
+Runs of four or more words:
+No runs of four or more words found.
+Total runs of four or more words: 0
+
+Longest run:
+Length: 3 words
+i a my
+
+Elapsed time: 14.745s
+   Compiling hamlet-rust v0.1.0 (/Users/a/hamlet-rust)
+    Finished `release` profile [optimized] target(s) in 0.59s
+     Running `target/release/parallel`
+Rayon thread count: 4
+Number of chunks: 1000
+
+Generated characters (k): 10000000000
+Total number of words: 356668062
+Hamlet dictionary size: 4606
+Unique matched words: 1462
+Total matches (including repetitions): 1931154
+
+Matches by word length:
+1 letters: 2 unique words, 1015786 total matches
+2 letters: 40 unique words, 752623 total matches
+3 letters: 209 unique words, 145001 total matches
+4 letters: 650 unique words, 16867 total matches
+5 letters: 526 unique words, 841 total matches
+6 letters: 35 unique words, 36 total matches
+
+Run counts by length:
+2-word runs: 10234
+3-word runs: 40
+4-word runs: 1
+
+Runs of four or more words:
+4 words: a do i he
+Total runs of four or more words: 1
+
+Longest run:
+Length: 4 words
+a do i he
+
+Elapsed time: 7.687s
+   Compiling hamlet-rust v0.1.0 (/Users/a/hamlet-rust)
+    Finished `release` profile [optimized] target(s) in 0.69s
+     Running `target/release/parallel`
+Rayon thread count: 8
+Number of chunks: 1000
+
+Generated characters (k): 10000000000
+Total number of words: 356675275
+Hamlet dictionary size: 4606
+Unique matched words: 1455
+Total matches (including repetitions): 1930613
+
+Matches by word length:
+1 letters: 2 unique words, 1015441 total matches
+2 letters: 40 unique words, 751669 total matches
+3 letters: 209 unique words, 145640 total matches
+4 letters: 650 unique words, 16986 total matches
+5 letters: 526 unique words, 849 total matches
+6 letters: 27 unique words, 27 total matches
+7 letters: 1 unique words, 1 total matches
+
+Run counts by length:
+2-word runs: 10284
+3-word runs: 53
+
+Runs of four or more words:
+No runs of four or more words found.
+Total runs of four or more words: 0
+
+Longest run:
+Length: 3 words
+i us a
+
+Elapsed time: 4.704s
+
+a@As-MacBook-Pro hamlet-rust % cargo run --release --bin parallel
+   Compiling hamlet-rust v0.1.0 (/Users/a/hamlet-rust)
+    Finished `release` profile [optimized] target(s) in 0.95s
+     Running `target/release/parallel`
+Rayon thread count: 8
+Number of chunks: 1000
+
+Generated characters (k): 10000000000
+Total number of words: 356642763
+Hamlet dictionary size: 4606
+Unique matched words: 1460
+Total matches (including repetitions): 1931874
+
+Matches by word length:
+1 letters: 2 unique words, 1015839 total matches
+2 letters: 40 unique words, 752706 total matches
+3 letters: 209 unique words, 145694 total matches
+4 letters: 650 unique words, 16759 total matches
+5 letters: 529 unique words, 846 total matches
+6 letters: 27 unique words, 27 total matches
+7 letters: 3 unique words, 3 total matches
+
+Run counts by length:
+2-word runs: 10322
+3-word runs: 57
+
+Runs of four or more words:
+No runs of four or more words found.
+Total runs of four or more words: 0
+
+Longest run:
+Length: 3 words
+a ay se
+
+Elapsed time: 5.220s
+a@As-MacBook-Pro hamlet-rust % 
+
+   Compiling hamlet-rust v0.1.0 (/Users/a/hamlet-rust)
+    Finished `release` profile [optimized] target(s) in 0.66s
+     Running `target/release/parallel`
+Rayon thread count: 8
+Number of chunks: 10000
+
+Generated characters (k): 100_000_000_000
+Total number of words: 3566488428
+Hamlet dictionary size: 4606
+Unique matched words: 2010
+Total matches (including repetitions): 19322322
+
+Matches by word length:
+1 letters: 2 unique words, 10164604 total matches
+2 letters: 40 unique words, 7526585 total matches
+3 letters: 209 unique words, 1455268 total matches
+4 letters: 650 unique words, 167592 total matches
+5 letters: 843 unique words, 7959 total matches
+6 letters: 255 unique words, 303 total matches
+7 letters: 11 unique words, 11 total matches
+
+Run counts by length:
+2-word runs: 103822
+3-word runs: 515
+4-word runs: 3
+
+Runs of four or more words:
+4 words: no i i has
+4 words: i i go on
+4 words: an a en up
+Total runs of four or more words: 3
+
+Longest run:
+Length: 4 words
+an a en up
+
+Elapsed time: 52.463s
+Rayon thread count: 8
+Number of chunks: 100000
+
+Generated characters (k): 1000000000000
+Total number of words: 35665232917
+Hamlet dictionary size: 4606
+Unique matched words: 2664
+Total matches (including repetitions): 193195951
+
+Matches by word length:
+1 letters: 2 unique words, 101611728 total matches
+2 letters: 40 unique words, 75249584 total matches
+3 letters: 209 unique words, 14572519 total matches
+4 letters: 650 unique words, 1678505 total matches
+5 letters: 843 unique words, 80500 total matches
+6 letters: 823 unique words, 3009 total matches
+7 letters: 96 unique words, 105 total matches
+8 letters: 1 unique words, 1 total matches
+
+Run counts by length:
+2-word runs: 1033971
+3-word runs: 5626
+4-word runs: 27
+
+Runs of four or more words:
+4 words: no lug a he
+4 words: oh or lo i
+4 words: a be a oh
+4 words: et a et a
+4 words: cue as to is
+4 words: me i i a
+4 words: a ho on at
+4 words: i a a me
+4 words: en a a an
+4 words: to if she a
+4 words: am duke en a
+4 words: a a a a
+4 words: in am or woe
+4 words: is i i eat
+4 words: a a so i
+4 words: re a a re
+4 words: to law lo a
+4 words: a em a a
+4 words: i it i i
+4 words: or em a a
+4 words: em a i of
+4 words: re a i i
+4 words: i i ply a
+4 words: on go a my
+4 words: ha a a hit
+4 words: a i i a
+4 words: a i do i
+Total runs of four or more words: 27
+
+Longest run:
+Length: 4 words
+a i do i
+
+Elapsed time: 527.265s
+      527.72 real      4101.93 user         6.93 sys
+          1413709824  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               87342  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              753782  involuntary context switches
+      42016865921193  instructions retired
+      11538402410788  cycles elapsed
+          1404712640  peak memory footprint

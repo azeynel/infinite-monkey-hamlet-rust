@@ -1,0 +1,12 @@
+# Benchmark: 10 Billion Characters
+
+Rayon thread count: 8
+Number of chunks: 1,000
+Generated characters: 10,000,000,000
+
+Total number of words: 356,687,694
+Hamlet dictionary size: 4,606
+Unique matched words: 1,445
+Total matches (including repetitions): 1,932,468
+
+Elapsed time: 5.299 seconds
