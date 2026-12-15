@@ -259,7 +259,11 @@ infinite-monkey-hamlet-rust/
 └── docs/
     └── methodology.md
 ```
+## AI Assistance
 
+ChatGPT (OpenAI) was used as an AI-assisted development tool throughout this project, particularly in the design, implementation, optimization, debugging, and testing of the parallel Rust implementation (`src/bin/parallel.rs`).
+
+The project direction, experimental design, implementation decisions, code review, testing, and interpretation of results were carried out by the author in collaboration with ChatGPT.
 ## 12. License
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
