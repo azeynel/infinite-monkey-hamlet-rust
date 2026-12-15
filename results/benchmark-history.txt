@@ -4,7 +4,7 @@
 Rayon thread count: 2
 Number of chunks: 1000
 
-Generated characters (k): 100_000_000_00
+Generated characters (k): 10_000_000_000
 Total number of words: 356660965
 Hamlet dictionary size: 4606
 Unique matched words: 1483
@@ -38,7 +38,7 @@ Elapsed time: 14.745s
 Rayon thread count: 4
 Number of chunks: 1000
 
-Generated characters (k): 10000000000
+Generated characters (k): 10_000_000_000
 Total number of words: 356668062
 Hamlet dictionary size: 4606
 Unique matched words: 1462
@@ -72,7 +72,7 @@ Elapsed time: 7.687s
 Rayon thread count: 8
 Number of chunks: 1000
 
-Generated characters (k): 10000000000
+Generated characters (k): 10_000_000_000
 Total number of words: 356675275
 Hamlet dictionary size: 4606
 Unique matched words: 1455
@@ -108,7 +108,7 @@ a@As-MacBook-Pro hamlet-rust % cargo run --release --bin parallel
 Rayon thread count: 8
 Number of chunks: 1000
 
-Generated characters (k): 10000000000
+Generated characters (k): 10_000_000_000
 Total number of words: 356642763
 Hamlet dictionary size: 4606
 Unique matched words: 1460
@@ -178,7 +178,7 @@ Elapsed time: 52.463s
 Rayon thread count: 8
 Number of chunks: 100000
 
-Generated characters (k): 1000000000000
+Generated characters (k): 1_000_000_000_000
 Total number of words: 35665232917
 Hamlet dictionary size: 4606
 Unique matched words: 2664
